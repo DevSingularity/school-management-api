@@ -2,6 +2,7 @@ import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';
 import { testConnection } from './config/db.js';
+import schoolRoutes from './routes/schoolRoutes.js';
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -23,6 +24,9 @@ app.get("/", (req, res) => {
     },
   });
 });
+
+// Routes
+app.use("/", schoolRoutes);
 
 // 404 Handler
 app.use((req, res) => {
