@@ -1,0 +1,455 @@
+{
+  "info": {
+    "_postman_id": "27096cbc-0796-4e0e-8b66-3cc0670fd1f3",
+    "name": "school-api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "49552391",
+    "_collection_link": "https://go.postman.co/collection/49552391-27096cbc-0796-4e0e-8b66-3cc0670fd1f3?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "listSchools",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/listSchools?latitude=40&longitude=54",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "listSchools"
+          ],
+          "query": [
+            {
+              "key": "latitude",
+              "value": "40"
+            },
+            {
+              "key": "longitude",
+              "value": "54"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "listSchoolsres",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5000/listSchools?latitude=40&longitude=54",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "listSchools"
+              ],
+              "query": [
+                {
+                  "key": "latitude",
+                  "value": "40"
+                },
+                {
+                  "key": "longitude",
+                  "value": "54"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "699"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"2bb-tHY5gqxuXx/OtvweF6Qwar2Oy0o\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 07 May 2026 11:49:35 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"message\": \"4 school(s) found\",\n    \"user_location\": {\n        \"latitude\": 40,\n        \"longitude\": 54\n    },\n    \"data\": [\n        {\n            \"id\": 1,\n            \"name\": \"Delhi Public School\",\n            \"address\": \"Sector 45, Gurgaon, Haryana\",\n            \"latitude\": 28.47439956665039,\n            \"longitude\": 77.09660339355469,\n            \"distance_km\": 2468.69\n        },\n        {\n            \"id\": 4,\n            \"name\": \"St. Xavier High School\",\n            \"address\": \"Fort, Mumbai, Maharashtra\",\n            \"latitude\": 18.932199478149414,\n            \"longitude\": 72.83159637451172,\n            \"distance_km\": 2954.73\n        },\n        {\n            \"id\": 2,\n            \"name\": \"Demo School\",\n            \"address\": \"123 Main St\",\n            \"latitude\": 40.712799072265625,\n            \"longitude\": -74.00599670410156,\n            \"distance_km\": 9613.97\n        },\n        {\n            \"id\": 3,\n            \"name\": \"Demo School 22\",\n            \"address\": \"123 Main St\",\n            \"latitude\": 40.712799072265625,\n            \"longitude\": -74.00599670410156,\n            \"distance_km\": 9613.97\n        }\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "listSchools Render",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://school-management-api-iork.onrender.com/listSchools?latitude=40&longitude=54",
+          "protocol": "https",
+          "host": [
+            "school-management-api-iork",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "listSchools"
+          ],
+          "query": [
+            {
+              "key": "latitude",
+              "value": "40"
+            },
+            {
+              "key": "longitude",
+              "value": "54"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "listSchools Render",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://school-management-api-iork.onrender.com/listSchools?latitude=40&longitude=54",
+              "protocol": "https",
+              "host": [
+                "school-management-api-iork",
+                "onrender",
+                "com"
+              ],
+              "path": [
+                "listSchools"
+              ],
+              "query": [
+                {
+                  "key": "latitude",
+                  "value": "40"
+                },
+                {
+                  "key": "longitude",
+                  "value": "54"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": ":status",
+              "value": 200
+            },
+            {
+              "key": "date",
+              "value": "Thu, 07 May 2026 15:02:35 GMT"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "content-length",
+              "value": "468"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "content-encoding",
+              "value": "br"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"416-WqNundX1UzNB4pcxJBjmNl4ovE0\""
+            },
+            {
+              "key": "rndr-id",
+              "value": "3fafe231-e4e7-480c"
+            },
+            {
+              "key": "server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "x-powered-by",
+              "value": "Express"
+            },
+            {
+              "key": "x-render-origin-server",
+              "value": "Render"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "cf-ray",
+              "value": "9f811b44aca53a5d-BOM"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"message\": \"6 school(s) found\",\n    \"user_location\": {\n        \"latitude\": 40,\n        \"longitude\": 54\n    },\n    \"data\": [\n        {\n            \"id\": 1,\n            \"name\": \"Delhi Public School\",\n            \"address\": \"Sector 45, Gurgaon, Haryana\",\n            \"latitude\": 28.47439956665039,\n            \"longitude\": 77.09660339355469,\n            \"distance_km\": 2468.69\n        },\n        {\n            \"id\": 2,\n            \"name\": \"Ryan International School\",\n            \"address\": \"Malad West, Mumbai, Maharashtra\",\n            \"latitude\": 19.18720054626465,\n            \"longitude\": 72.84809875488281,\n            \"distance_km\": 2932.11\n        },\n        {\n            \"id\": 3,\n            \"name\": \"Kendriya Vidyalaya\",\n            \"address\": \"IIT Campus, Powai, Mumbai\",\n            \"latitude\": 19.133499145507812,\n            \"longitude\": 72.91290283203125,\n            \"distance_km\": 2940.86\n        },\n        {\n            \"id\": 5,\n            \"name\": \"The Cathedral School\",\n            \"address\": \"Fort, Mumbai, Maharashtra\",\n            \"latitude\": 18.93600082397461,\n            \"longitude\": 72.83570098876953,\n            \"distance_km\": 2954.62\n        },\n        {\n            \"id\": 4,\n            \"name\": \"St. Xavier High School\",\n            \"address\": \"Fort, Mumbai, Maharashtra\",\n            \"latitude\": 18.932199478149414,\n            \"longitude\": 72.83159637451172,\n            \"distance_km\": 2954.73\n        },\n        {\n            \"id\": 6,\n            \"name\": \"Demo School 100\",\n            \"address\": \"987 Main st\",\n            \"latitude\": 50.45600128173828,\n            \"longitude\": -62.00600051879883,\n            \"distance_km\": 8187.35\n        }\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "addSchool",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\":\"Demo School 100\",\r\n    \"address\": \"987 Main st\",\r\n    \"city\": \"Kolkata\",\r\n    \"latitude\": 50.456,\r\n    \"longitude\": -62.006,\r\n    \"state\": \"Bengal\",\r\n    \"zipCode\": \"400087\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/addSchool",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "addSchool"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "addSchoolres",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"Demo School 100\",\r\n    \"address\": \"987 Main st\",\r\n    \"city\": \"Kolkata\",\r\n    \"latitude\": 50.456,\r\n    \"longitude\": -62.006,\r\n    \"state\": \"Bengal\",\r\n    \"zipCode\": \"400087\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/addSchool",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "addSchool"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "157"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"9d-j/alQvku/97/av1Vm1usvEkMaXI\""
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 07 May 2026 11:56:35 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"message\": \"School added successfully\",\n    \"data\": {\n        \"id\": 5,\n        \"name\": \"Demo School 100\",\n        \"address\": \"987 Main st\",\n        \"latitude\": 50.456,\n        \"longitude\": -62.006\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "addSchool Render",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\":\"Demo School 100\",\r\n    \"address\": \"987 Main st\",\r\n    \"city\": \"Kolkata\",\r\n    \"latitude\": 50.456,\r\n    \"longitude\": -62.006,\r\n    \"state\": \"Bengal\",\r\n    \"zipCode\": \"400087\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://school-management-api-iork.onrender.com/addSchool",
+          "protocol": "https",
+          "host": [
+            "school-management-api-iork",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "addSchool"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "addSchool Render",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"Demo School 100\",\r\n    \"address\": \"987 Main st\",\r\n    \"city\": \"Kolkata\",\r\n    \"latitude\": 50.456,\r\n    \"longitude\": -62.006,\r\n    \"state\": \"Bengal\",\r\n    \"zipCode\": \"400087\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://school-management-api-iork.onrender.com/addSchool",
+              "protocol": "https",
+              "host": [
+                "school-management-api-iork",
+                "onrender",
+                "com"
+              ],
+              "path": [
+                "addSchool"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": ":status",
+              "value": 201
+            },
+            {
+              "key": "date",
+              "value": "Thu, 07 May 2026 15:01:26 GMT"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "content-length",
+              "value": "121"
+            },
+            {
+              "key": "access-control-allow-origin",
+              "value": "*"
+            },
+            {
+              "key": "content-encoding",
+              "value": "br"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"9d-xfCV+c717ziqkc0JYKZxJRT/i20\""
+            },
+            {
+              "key": "rndr-id",
+              "value": "d0fdf892-b772-49cf"
+            },
+            {
+              "key": "server",
+              "value": "cloudflare"
+            },
+            {
+              "key": "vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "key": "x-powered-by",
+              "value": "Express"
+            },
+            {
+              "key": "x-render-origin-server",
+              "value": "Render"
+            },
+            {
+              "key": "cf-cache-status",
+              "value": "DYNAMIC"
+            },
+            {
+              "key": "cf-ray",
+              "value": "9f81190cbb4d8ee5-BOM"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"success\": true,\n    \"message\": \"School added successfully\",\n    \"data\": {\n        \"id\": 6,\n        \"name\": \"Demo School 100\",\n        \"address\": \"987 Main st\",\n        \"latitude\": 50.456,\n        \"longitude\": -62.006\n    }\n}"
+        }
+      ]
+    }
+  ]
+}
