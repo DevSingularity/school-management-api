@@ -5,6 +5,7 @@ A RESTful API built with **Node.js + Express + MySQL** to manage school data wit
 Deployed on Render: [https://school-management-api-iork.onrender.com](https://school-management-api-iork.onrender.com)
 
 Postman collection link: [postman-collection](https://samanpandey-in-1849322.postman.co/workspace/Saman-Pandey's-Workspace~ace28e28-4aeb-4708-84f9-c68703d2e95f/collection/49552391-27096cbc-0796-4e0e-8b66-3cc0670fd1f3?action=share&source=copy-link&creator=49552391)
+
 Collection json file: `school-api.postman_collection.json`
 ---
 
